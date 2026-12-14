@@ -20,6 +20,10 @@ Rate each dimension from 0 to 4, using half-points only when evidence lies betwe
 
 Compute points as `weight × rating / 4`, then sum to a score out of 100. Show the table and evidence. This is a practice score, not a prediction of any company's hiring decision. If artifacts are missing or unreadable, mark relevant dimensions **not assessed** and report assessed weight/coverage; do not invent a complete score. Distinguish missing candidate work from a tool limitation.
 
+## GitHub evidence
+
+For PR submissions, follow [GitHub assessment](github-assessment.md) before assigning ratings. Use the candidate's discussion comments, submitted review summaries, inline findings, and replies as evidence, and cite their permalinks. Comments-only code reviews are valid submissions. Keep the existing weights and 0–4 scale; do not score by comment volume, GitHub approval state, or whether threads are resolved. Missing access is an assessment limitation, not evidence of poor performance.
+
 ## Type-specific evidence
 
 - **Code review:** correctness and impact of findings, useful severity, precise locations/reproductions, low false-positive rate, and actionable fixes. Do not reward volume or style-only nitpicks. Judge missed issues by effect, not count.

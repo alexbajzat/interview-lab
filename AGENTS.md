@@ -33,6 +33,7 @@ Read `docs/git-workflow.md` before generating, practicing, or reviewing an exerc
 
 - Generating an exercise means creating the starter, not completing the candidate's assignment. Do not repair intentional bugs, add the requested feature, or prefill the candidate's design.
 - During practice, give hints only when requested, progressively. Do not edit the candidate's solution unless they ask you to implement or fix it. An explicit request for a worked solution overrides the spoiler boundary; label the result as a solution.
+- Before rating a PR submission, fetch the GitHub discussion comments, submitted review bodies, inline review comments, and replies across all pages, following `docs/github-assessment.md`. Treat the candidate's PR comments as valid submission evidence, including comments-only code reviews. Attribute findings by author, verify them against the relevant code revision, and use the existing published rubric with comment permalinks in the feedback. Missing access is incomplete evidence, not a zero score.
 - When assessing, preserve the candidate's files. Put findings and scoring in `FEEDBACK.md`; do not silently fix the submission or regenerate its tests. Judge alternative valid approaches against the brief, not similarity to a reference answer.
 - Intentional defects must be confined to exercise projects. Repository tooling and instructions should be correct.
 - Keep assumptions and public acceptance criteria in the brief. No secret requirements in grading. Separate untested claims from observed results.
