@@ -6,6 +6,8 @@ Read this before rating a PR-based exercise. The existing exercise brief and `do
 
 Resolve the repository, exercise, candidate GitHub identity, and PR URL from the user's request and exercise context. Do not assume the PR author is the candidate: in a code-review exercise the candidate may be reviewing an agent-authored starter. If several authors or PRs make attribution ambiguous, clarify before assigning their findings to the candidate.
 
+For a code-review exercise, locate the feature PR from the brief or curation PR. Verify the feature head, the exercise base and the reviewed revision. Inspect the feature diff against its recorded baseline. Include relevant comments on other linked PRs, including earlier exercises reviewed on a curation PR. Count each finding once.
+
 GitHub review comments and review summaries are valid submissions. A comments-only code review does not need duplicated content in `SUBMISSION.md` or a code change. Read the explicitly identified PR and any relevant linked exercise/attempt PR. Reading findings on a curation PR does not turn it into a solution PR or authorize changing its base. Feedback and scoring artifacts still belong on the attempt branch, whose PR targets the exercise branch.
 
 ## Retrieve the complete discussion

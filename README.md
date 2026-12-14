@@ -26,7 +26,7 @@ Each exercise is authored in its own worktree on `exercise/<id>`. Its curation P
 
 Practice in a separate worktree on `solution/<id>/<attempt>`. Solution-review PRs target the exercise branch, so answers, completed diagrams, progress, and feedback stay off `main`. Agents open PRs but **never merge any branch or enable auto-merge unless you explicitly instruct them to**. Only exercises worth retaining should be recommended for inclusion.
 
-For a code-review exercise, you can submit your findings as GitHub PR comments and then ask the assessment agent to rate them. It fetches the PR conversation, review summaries, inline comments, and replies, verifies your findings, and applies the existing rubric with links to the evidence. See [GitHub assessment](docs/github-assessment.md).
+For a code-review exercise, open **Files changed** on the feature PR linked from the brief. Its base branch already contains the project. The separate curation PR adds that baseline to the collection. You can submit your findings as inline comments and a summary on the feature PR, then ask the assessment agent to rate them. It fetches the PR conversation, review summaries, inline comments, and replies, verifies your findings, and applies the existing rubric with links to the evidence. See [GitHub assessment](docs/github-assessment.md).
 
 See [the Git workflow](docs/git-workflow.md) for branch naming, curation criteria, and review steps. These are agent instructions, not installed GitHub branch-protection rules.
 

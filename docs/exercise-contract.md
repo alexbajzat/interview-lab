@@ -48,7 +48,7 @@ Include the type, level, language/runtime, estimated duration, learning focus, t
 
 | Kind | Starter and expected candidate output |
 | --- | --- |
-| `code-review` | A plausible, runnable change or small codebase with realistic issues. State whether the candidate reviews the whole project or a specific diff. Candidate delivers prioritized findings with locations, consequences, and proposed fixes; code changes are optional unless requested. |
+| `code-review` | A working baseline and a separate [feature PR](git-workflow.md#code-review-exercises) with a realistic, focused diff against that baseline. Identify the review PR in the brief, distinguish setup for each branch and accept prioritized inline findings with consequences and proposed fixes. Implementation is optional unless requested. |
 | `feature` | A working baseline with passing existing tests. Specify the new behavior and examples. Candidate implements the feature with regression tests. Do not preimplement it. |
 | `debugging` | A reproducible symptom and enough context to investigate it. Separate passing baseline checks from a documented failing reproduction where appropriate. Candidate diagnoses, fixes, and adds a regression test. Avoid giving away the root cause in filenames or comments. |
 | `system-design` | A scenario, workload, functional requirements, reliability/latency constraints, and explicit tradeoffs to explore. Candidate delivers a diagram, assumptions, estimates, data/API model, failure analysis, and decisions. Leave architectural choices open. |
