@@ -1,0 +1,2 @@
+#!/bin/sh
+exec ruby --disable-gems "$(dirname "$0")/lab.rb" "$@"

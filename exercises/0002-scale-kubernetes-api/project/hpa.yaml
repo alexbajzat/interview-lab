@@ -1,0 +1,18 @@
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: menu-scaling
+spec:
+  scaleTargetRef:
+    apiVersion:
+    kind:
+    name:
+  minReplicas:
+  maxReplicas:
+  metrics:
+    - type: Resource
+      resource:
+        name:
+        target:
+          type:
+          averageUtilization:

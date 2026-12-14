@@ -1,0 +1,4 @@
+# Each row represents an independent sample. Append your own case here.
+- {name: morning, replicas: 3, mean_cpu_m: 60, expected: 2}
+- {name: busy, replicas: 3, mean_cpu_m: 180, expected: 5}
+- {name: event, replicas: 5, mean_cpu_m: 240, expected: 6}
