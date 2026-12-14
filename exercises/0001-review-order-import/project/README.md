@@ -1,8 +1,18 @@
-# Order import — proposed PR head
+# Catalog service
 
-Start with [the exercise brief](../BRIEF/SUMMARY.md). This project intentionally contains review material; do not treat it as a production template.
+The exercise branch contains the existing stock model, repository and V1 schema. The [exercise brief](../BRIEF/SUMMARY.md) links to the feature PR. Leave your review on that PR.
 
-## Runtime and commands
+## Running the baseline
+
+With JDK 21, run this from `project/` on `exercise/0001-review-order-import` to build the catalog and start it once against H2. It exits after initialization. The baseline has no order endpoints or service tests.
+
+```sh
+DB_URL='jdbc:h2:mem:catalog;MODE=PostgreSQL' ./mvnw clean verify spring-boot:run -Dspring-boot.run.arguments=--spring.main.web-application-type=none
+```
+
+## Running the proposed changes
+
+Use a fresh checkout of `feature/0001-order-import` for all commands below. You can also review entirely on GitHub.
 
 Use **JDK 21**. The included Maven wrapper pins **Maven 3.9.9**. Spring Boot's **3.5.0** parent pins the dependency graph, including Hibernate **6.6.15.Final**; Maven has no required lockfile here. First execution downloads Maven and dependencies. Windows can use `mvnw.cmd`.
 
@@ -13,7 +23,7 @@ From this directory:
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=local
 ```
 
-Expected baseline: three passing service tests. The local app listens on port 8080, creates an ephemeral H2 database, and seeds COFFEE and TEA with 100 units each. Stop with Ctrl-C; restarting resets local data. Run tests before starting the timer if you want to use them during review. A static review is sufficient.
+Expected result on the feature branch is three passing service tests. The local app listens on port 8080, creates an ephemeral H2 database, and seeds COFFEE and TEA with 100 units each. Stop with Ctrl-C; restarting resets local data. Run tests before starting the timer if you want to use them during review. A static review is sufficient.
 
 In another terminal:
 
@@ -23,7 +33,7 @@ curl -sS -H 'Content-Type: application/json' http://localhost:8080/orders/import
 curl -sS 'http://localhost:8080/orders?page=0&size=25'
 ```
 
-The first call returns `{"accepted":1,"rejected":0}`; history contains that order and its line. These smoke calls do not cover all requirements. The email and password in local fixtures are synthetic.
+The first call returns `{"accepted":1,"rejected":0}`. History contains that order and its line. These smoke calls do not cover all requirements. The email and password in local fixtures are synthetic.
 
 ## Optional PostgreSQL environment
 
@@ -46,8 +56,4 @@ Stop the app before removing its disposable database:
 docker compose down
 ```
 
-The PostgreSQL path is optional; the author verification record is kept separately from candidate materials. Local/H2 success alone does not establish PostgreSQL or deployment behavior.
-
-## Files
-
-`src/main/resources/application.yml` is production-effective by default. Local/test profiles explicitly override selected settings. `../review/PR.patch` supplies the review scope; the current source is its complete head. Write findings in `../SUBMISSION.md`; no code fix is required.
+Local/H2 success alone does not establish PostgreSQL or deployment behavior.

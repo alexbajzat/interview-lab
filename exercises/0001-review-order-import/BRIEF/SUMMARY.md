@@ -6,7 +6,7 @@ A catalog service is adding bulk order imports and an order-history endpoint. Re
 
 ## Start here
 
-Read [the PR description](../review/PR.md), then [the diff](../review/PR.patch). `project/` is the proposed head; unchanged files are context. Focus on interactions among persistence configuration, transaction boundaries, queries, and tests. The versions are intentionally fixed for this exercise, not a dependency-upgrade assignment.
+Open the [bulk order imports and history PR](https://github.com/alexbajzat/interview-lab/pulls?q=is%3Apr+head%3Afeature%2F0001-order-import+base%3Aexercise%2F0001-review-order-import) and select **Files changed**. The base is the existing catalog service on `exercise/0001-review-order-import`. The proposed changes are on `feature/0001-order-import`. Review the feature diff in the context of the existing code. Dependency upgrades are out of scope.
 
 ## Requirements and operating context
 
@@ -21,17 +21,17 @@ Read [the PR description](../review/PR.md), then [the diff](../review/PR.patch).
 
 Spend 5 minutes on context, 25 reviewing, 10 writing findings/test proposals, and 5 prioritizing. Stop at 45 minutes; finding everything is not required.
 
-Use [SUBMISSION.md](../SUBMISSION.md). Aim for 5–8 strong findings: severity (`critical`, `major`, `minor`, `suggestion`), file/line, trigger, consequence, and actionable fix. Include a merge decision, your top three blockers, three targeted regression checks, one good design choice, and any uncertainty. Combine symptoms with the same cause. A test plan is sufficient; distinguish predicted behavior from observations.
+Leave inline comments on the feature PR and post a summary with your decision. GitHub comments alone are sufficient. Alternatively, use [SUBMISSION.md](../SUBMISSION.md) on your attempt branch. Aim for 5–8 strong findings covering severity (`critical`, `major`, `minor`, `suggestion`), file/line, trigger, consequence, and actionable fix. Include a merge decision, your top three blockers, three targeted regression checks, one good design choice, and any uncertainty. Combine symptoms with the same cause. A test plan is sufficient; distinguish predicted behavior from observations.
 
 ## Setup and evaluation
 
-No execution is needed to review. Optional verification, from `project/`, requires JDK 21 and downloads on first use:
+Static review is sufficient. To run the proposed code, use JDK 21 in a fresh checkout of `feature/0001-order-import` and run these commands from the exercise’s `project/` directory. First use downloads dependencies.
 
 ```sh
 ./mvnw test
 ./mvnw spring-boot:run -Dspring-boot.run.profiles=local
 ```
 
-The starter has three passing smoke tests; green tests are evidence to assess, not acceptance proof. See [setup details](../project/README.md).
+The feature branch includes three passing smoke tests. Consider what those tests establish. See [setup details](../project/README.md).
 
 Scoring: correctness/coverage **35**, causal reasoning/tradeoffs **25**, tests/evidence **15**, architecture/reliability **10**, communication/prioritization **15**. Impact and precision outweigh issue count; false positives reduce the relevant dimension. Ask for a hint or assessment when ready. The timebox does not schedule a timer.
