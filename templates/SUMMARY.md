@@ -1,5 +1,7 @@
 # {{title}}
 
+TODO: In two or three sentences, describe the context, what the candidate must do, and the main scope boundary or deliverable. Keep it specific and do not reveal the solution.
+
 | Field | Value |
 | --- | --- |
 | Exercise | `{{id}}` |
@@ -8,37 +10,21 @@
 | Language | {{language}} |
 | Timebox | {{minutes}} minutes |
 
-## Scenario
+## Task and deliverables
 
-TODO: Describe the realistic context without revealing the solution.
-
-## Learning objectives
-
-TODO: State the skills this exercise practices.
-
-## Your task
-
-TODO: Describe the assignment, review scope, and concrete expected output.
+TODO: Use a few short bullets to state the assignment, learning focus, and required output (code, findings, tests, or editable diagram). Record reasoning and validation evidence in `SUBMISSION.md`. Do not repeat the opening description.
 
 ## Requirements and acceptance criteria
 
-TODO: Specify observable behavior, examples, edge cases, and any workload/SLO assumptions. Avoid hidden requirements.
+TODO: List only the acceptance criteria needed to define success: observable behavior, key examples/edge cases, and relevant workload/SLO assumptions. Avoid hidden requirements.
 
 ## Constraints and out of scope
 
 TODO: Bound the exercise to its timebox and level; state permitted tools/help and scope exclusions.
 
-## Setup and commands
+## Setup and baseline
 
-TODO: Name exact runtime versions, working directory, dependency installation, and run/test commands. For design-only work, state that no runtime is required and describe the drawing workflow.
-
-## Expected starter behavior
-
-TODO: Record checks that pass and any intentional failing reproduction or missing feature. Describe symptoms, not root causes. Mark design-only checks as not applicable.
-
-## Deliverables
-
-TODO: Specify required code, findings, tests, or editable diagram. Record reasoning and validation evidence in `SUBMISSION.md`.
+TODO: Name the runtime/version, working directory, and essential install/run/test commands; link longer setup details from `project/README.md`. State expected passing checks and any intentional failing symptom or missing feature without revealing root causes. For design-only work, state that no runtime is required and briefly describe the drawing workflow.
 
 ## Evaluation
 

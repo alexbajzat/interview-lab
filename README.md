@@ -18,6 +18,8 @@ Other examples:
 
 The agent reads [AGENTS.md](AGENTS.md) and the repository skills. Start each exercise at its **`BRIEF/SUMMARY.md`**. Submit code in `project/`, written answers in `SUBMISSION.md`, and system diagrams in `project/design/`. Feedback is saved in `FEEDBACK.md` after you request assessment.
 
+Exercises have ordered numeric prefixes and descriptive names, such as `0001-debug-job-queue` and `0002-add-api-pagination`. Each brief opens with two or three sentences explaining the scope, followed by concise requirements, setup, and deliverables.
+
 ## Repository layout
 
 ```text

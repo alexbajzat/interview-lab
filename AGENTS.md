@@ -4,6 +4,8 @@
 
 This repository is for the user's interview practice. Each exercise is self-contained under `exercises/<four-or-more-digit-id>-<slug>/`. Every exercise must have `BRIEF/SUMMARY.md`. Choose a language and runtime per exercise; use the user's choice when provided.
 
+Prefix exercise folders with an increasing, zero-padded number (`0001-`, `0002-`, etc.) so practice order is visible. Follow it with a short, descriptive action/topic slug, such as `0001-debug-job-queue` or `0002-add-api-pagination`. Keep existing numbers stable. Start each brief with a concise two- or three-sentence scope description: the context, what the candidate must do, and the main boundary or deliverable. Keep the rest focused and avoid repeating the same information across sections.
+
 Select the mode from the user's request:
 
 | Request | Read |

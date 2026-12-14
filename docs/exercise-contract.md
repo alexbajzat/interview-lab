@@ -30,13 +30,15 @@ System-design projects also contain `project/design/architecture.excalidraw` (in
 Kinds: `code-review`, `feature`, `debugging`, `system-design`.
 Levels: `junior`, `mid`, `senior`, `staff`.
 Statuses: `draft`, `ready`, `in-progress`, `submitted`, `reviewed`.
-Use a unique increasing ID; do not rename a started exercise. The timestamp is an actual creation time in Europe/Bucharest, not the sample above.
+Use a unique increasing numeric prefix padded to at least four digits (`0001-`, `0002-`, etc.) to show practice order. Add a short action/topic slug that communicates the exercise scope, such as `0001-debug-job-queue` or `0002-add-api-pagination`. The scaffolder chooses the next number. Keep existing numbers stable; do not renumber or rename started exercises. The timestamp is an actual creation time in Europe/Bucharest, not the sample above.
 
 `draft` means incomplete authoring. `ready` means the starter and instructions have been checked. `in-progress` starts when the user begins; `submitted` requires a submission or review request; `reviewed` requires feedback. Do not infer completion from elapsed time.
 
 ## Brief and starter quality
 
-Include the scenario, type, level, language/runtime, estimated duration, learning objectives, task, constraints, acceptance criteria, setup, exact commands, expected baseline results, deliverables, scoring dimensions, and what is out of scope. Timeboxes guide practice; they do not start a timer or create a reminder.
+Start the brief with a succinct two- or three-sentence description covering the context, candidate task, and main scope boundary or deliverable. Use a short, descriptive title. Aim for roughly 250–400 words for the brief, excluding command blocks and metadata; this is a readability target, not a reason to omit necessary requirements. Avoid long fictional backstories and repeated descriptions.
+
+Include the type, level, language/runtime, estimated duration, learning focus, task, constraints, acceptance criteria, essential setup commands, expected baseline results, deliverables, scoring dimensions, and what is out of scope. Combine related information into compact bullets. Link longer setup details from `project/README.md` and supporting specifications when needed, keeping the core assignment understandable from the brief alone. Timeboxes guide practice; they do not start a timer or create a reminder.
 
 | Kind | Starter and expected candidate output |
 | --- | --- |
