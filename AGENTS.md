@@ -17,6 +17,18 @@ Select the mode from the user's request:
 
 Read `docs/exercise-contract.md` before creating an exercise. Scope subsequent reads and commands to the selected exercise. Do not glob or read `.instructor/` during coaching. If you already know the answer from generation, preserve the same spoiler boundary in your replies.
 
+## Branches, worktrees, and pull requests
+
+Read `docs/git-workflow.md` before generating, practicing, or reviewing an exercise.
+
+- Every exercise has a dedicated `exercise/<id>` starter branch and its own Git worktree. Create new exercises there, never in the main checkout. Check existing worktrees, branches, open PRs, and local untracked exercises before allocating an ID.
+- `main` contains curated exercise starters and repository infrastructure. Never commit solutions, completed submissions, answer diagrams, assessment feedback, or practice-progress changes to `main` or to a starter branch intended for it.
+- Open an exercise curation PR from `exercise/<id>` into `main`. Recommend inclusion only after checking usefulness, distinctness, scope, reproducibility, and absence of spoilers. Passing tests alone does not establish that an exercise is worth including.
+- Practice on a separate `solution/<id>/<attempt>` branch and worktree created from `exercise/<id>`. Open solution-review PRs with that exercise branch as the base, never `main`. Keep assessment feedback on the solution branch.
+- **Never merge any branch or PR unless the user explicitly instructs you to merge it.** Do not enable auto-merge or a merge queue, bypass PR review with direct pushes to `main`, or treat a request to create, publish, review, approve, or finish work as merge authorization.
+- Even after an explicitly authorized solution merge, never propagate solution content into `main`. Keep or reconstruct a clean starter-only branch for curation. Preserve the exercise base branch while solution PRs depend on it; do not delete branches or worktrees automatically.
+- Repository maintenance also uses a dedicated branch and PR into `main`. Before publishing, verify the PR base, head, and complete diff; avoid duplicate PRs and never include unrelated user changes.
+
 ## Practice boundaries
 
 - Generating an exercise means creating the starter, not completing the candidate's assignment. Do not repair intentional bugs, add the requested feature, or prefill the candidate's design.

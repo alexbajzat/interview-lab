@@ -7,6 +7,8 @@ description: Create Excalidraw context diagrams or inspect and assess the user's
 
 Read `docs/excalidraw.md` for the connection and artifact workflow. Read the selected brief before drawing or assessing. Decide whether this is exercise authoring, candidate coaching, or submission assessment; do not draw the answer during practice without a request for a solution.
 
+Follow `docs/git-workflow.md`: blank candidate scenes and provided context belong to the exercise starter; completed architectures, worked reference diagrams, and assessment feedback belong only to a solution branch or ignored instructor material. Never include a solution diagram in a curation PR into `main`.
+
 ## Drawing
 
 Discover the live Excalidraw tools. Call its format reference (`read_me` on the configured official server) before the first drawing call. Use stable IDs, legible labels, directional arrows, a compact legend, and grouping for trust or deployment boundaries when relevant. Show important data flow and synchronous/asynchronous behavior. Prefer a small readable diagram over a dense inventory of technologies.

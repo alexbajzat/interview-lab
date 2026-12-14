@@ -20,6 +20,14 @@ The agent reads [AGENTS.md](AGENTS.md) and the repository skills. Start each exe
 
 Exercises have ordered numeric prefixes and descriptive names, such as `0001-debug-job-queue` and `0002-add-api-pagination`. Each brief opens with two or three sentences explaining the scope, followed by concise requirements, setup, and deliverables.
 
+## Worktrees and review PRs
+
+Each exercise is authored in its own worktree on `exercise/<id>`. Its curation PR targets `main`, which contains accepted, unsolved exercises and shared repository tooling.
+
+Practice in a separate worktree on `solution/<id>/<attempt>`. Solution-review PRs target the exercise branch, so answers, completed diagrams, progress, and feedback stay off `main`. Agents open PRs but **never merge any branch or enable auto-merge unless you explicitly instruct them to**. Only exercises worth retaining should be recommended for inclusion.
+
+See [the Git workflow](docs/git-workflow.md) for branch naming, curation criteria, and review steps. These are agent instructions, not installed GitHub branch-protection rules.
+
 ## Repository layout
 
 ```text
@@ -35,7 +43,7 @@ exercises/
     BRIEF/SUMMARY.md        Scenario, requirements, setup, deliverables
     project/               Independent codebase or design workspace
     SUBMISSION.md          Your reasoning, notes, and tradeoffs
-    FEEDBACK.md            Created on assessment
+    FEEDBACK.md            Created on the solution branch during assessment
 .instructor/               Local, ignored answer keys and author checks
 ```
 
@@ -44,6 +52,8 @@ No exercises are generated yet. The prompts above start the first one; the scrip
 ## Repository tools
 
 Requires Python 3.10+ for the repository scripts. Individual exercises declare their own runtime and setup requirements.
+
+First create the exercise branch and worktree described in [the Git workflow](docs/git-workflow.md). Run the following inside that worktree; the scaffolder creates folders but does not manage Git branches or PRs.
 
 ```sh
 python3 scripts/new_exercise.py job-queue --title "Background job queue" \
@@ -67,4 +77,4 @@ Codex skills live in `.agents/skills/`. If your client does not discover them, a
 
 The repository includes an Excalidraw MCP configuration. Open/trust this project and start a fresh agent session so the client can load it. Use `/mcp` in Codex to check whether `excalidraw` is connected. A configuration file does not itself activate tools in an already running conversation. See [the Excalidraw guide](docs/excalidraw.md) for drawing, file import, and assessment.
 
-Answer keys in `.instructor/` are excluded from Git to reduce accidental spoilers. This is a workflow convention, not a security boundary or a backup. A clone will not include them; assessment can still use the public brief, submission, and observed behavior. Keep the starter state in Git before you begin an exercise if you want a reliable before/after diff.
+Answer keys in `.instructor/` are excluded from Git to reduce accidental spoilers. This is a workflow convention, not a security boundary or a backup. A clone will not include them; assessment can still use the public brief, submission, and observed behavior. Commit the starter state before beginning an attempt and record its SHA in the review PR for a reliable before/after diff.
