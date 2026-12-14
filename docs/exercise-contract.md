@@ -1,5 +1,11 @@
 # Exercise contract
 
+## Version-control scope
+
+Follow [the Git workflow](git-workflow.md): each exercise has a dedicated starter branch/worktree and curation PR into `main`; candidate attempts have separate branches/worktrees and review PRs targeting the exercise branch. No merge is permitted without explicit user instructions.
+
+On `main` and clean starter branches, retain only the unsolved exercise and unfilled submission/design templates. Completed submissions, solutions, reference diagrams, assessment feedback, and practice-progress metadata belong on attempt branches. A curation recommendation assesses educational value and suitability, not just whether checks pass.
+
 ## Required files
 
 - `exercise.json`: metadata described below.
@@ -32,7 +38,7 @@ Levels: `junior`, `mid`, `senior`, `staff`.
 Statuses: `draft`, `ready`, `in-progress`, `submitted`, `reviewed`.
 Use a unique increasing numeric prefix padded to at least four digits (`0001-`, `0002-`, etc.) to show practice order. Add a short action/topic slug that communicates the exercise scope, such as `0001-debug-job-queue` or `0002-add-api-pagination`. The scaffolder chooses the next number. Keep existing numbers stable; do not renumber or rename started exercises. The timestamp is an actual creation time in Europe/Bucharest, not the sample above.
 
-`draft` means incomplete authoring. `ready` means the starter and instructions have been checked. `in-progress` starts when the user begins; `submitted` requires a submission or review request; `reviewed` requires feedback. Do not infer completion from elapsed time.
+`draft` means incomplete authoring. `ready` means the starter and instructions have been checked. Starter branches and accepted exercises on `main` retain `ready`; the following practice statuses apply only to attempt branches. `in-progress` starts when the user begins; `submitted` requires a submission or review request; `reviewed` requires feedback. Do not infer completion from elapsed time.
 
 ## Brief and starter quality
 
@@ -53,4 +59,4 @@ Code starters should resemble interview-sized projects, with meaningful behavior
 
 Store optional answer keys and author validation in `.instructor/<id>/`. Record expected findings, accepted alternatives, reference checks, and hint progression there. These files are local only and are not required to assess an exercise.
 
-On assessment, write `FEEDBACK.md` containing the overall score, per-dimension evidence, strengths, prioritized gaps, checks actually run and their outcomes, limitations, and a focused next practice step. Use `docs/rubrics.md`. Do not invent runtime results or treat an answer key as the sole valid solution.
+On assessment, write `FEEDBACK.md` on the solution branch only, containing the overall score, per-dimension evidence, strengths, prioritized gaps, checks actually run and their outcomes, limitations, and a focused next practice step. Use `docs/rubrics.md`. Do not invent runtime results or treat an answer key as the sole valid solution.
