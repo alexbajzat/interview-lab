@@ -4,11 +4,22 @@ spring:
     username: ${DB_USER:orders}
     password: ${DB_PASSWORD:local-only}
     hikari:
-      maximum-pool-size: 8
-      minimum-idle: 2
+      maximum-pool-size: 40
+      minimum-idle: 40
   flyway:
-    enabled: true
+    enabled: false
   jpa:
     open-in-view: false
     hibernate:
-      ddl-auto: validate
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          batch-size: 50
+        order_inserts: true
+        query:
+          fail_on_pagination_over_collection_fetch: false
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE
