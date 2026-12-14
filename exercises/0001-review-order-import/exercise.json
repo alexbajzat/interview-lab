@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "0001-review-order-import",
+  "title": "Review the order import PR",
+  "kind": "code-review",
+  "language": "Java",
+  "level": "senior",
+  "timebox_minutes": 45,
+  "status": "ready",
+  "topics": [
+    "Spring Boot",
+    "Hibernate configuration",
+    "transactions",
+    "concurrency",
+    "pagination",
+    "PR review"
+  ],
+  "created_at": "2026-12-14T12:15:33+02:00"
+}

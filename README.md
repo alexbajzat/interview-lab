@@ -47,7 +47,7 @@ exercises/
 .instructor/               Local, ignored answer keys and author checks
 ```
 
-No exercises are generated yet. The prompts above start the first one; the scripts create scaffolds, while the AI creates the actual project and exercise content.
+See [available exercises](exercises/README.md) to start practicing. The scripts create scaffolds; the agent creates and verifies the actual project and exercise content.
 
 ## Repository tools
 

@@ -6,4 +6,6 @@ Follow the numeric prefixes for practice order: `0001-debug-job-queue`, `0002-ad
 
 Each exercise is authored in a dedicated worktree and proposed to `main` through a curation PR. Practice and feedback stay on solution branches whose review PRs target the exercise branch. Follow [the Git workflow](../docs/git-workflow.md); never merge without explicit user instructions.
 
-Ask the agent to generate an exercise to start. The repository intentionally begins without a preselected language or exercise.
+## Available exercises
+
+- [0001 — Review the order import PR](0001-review-order-import/BRIEF/SUMMARY.md): senior Java / Spring Boot / Hibernate code review, 45 minutes.
