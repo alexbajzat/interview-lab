@@ -1,0 +1,31 @@
+# Interview Lab agent instructions
+
+## Purpose and modes
+
+This repository is for the user's interview practice. Each exercise is self-contained under `exercises/<four-or-more-digit-id>-<slug>/`. Every exercise must have `BRIEF/SUMMARY.md`. Choose a language and runtime per exercise; use the user's choice when provided.
+
+Select the mode from the user's request:
+
+| Request | Read |
+| --- | --- |
+| Generate or revise an exercise | `.agents/skills/generate-exercise/SKILL.md` |
+| Run a mock interview, explain the brief, or offer hints | `.agents/skills/interview-coach/SKILL.md` |
+| Assess a completed code or written submission | `.agents/skills/review-exercise/SKILL.md` |
+| Draw or assess a system design | `.agents/skills/excalidraw-design/SKILL.md` (plus generation or assessment as appropriate) |
+
+Read `docs/exercise-contract.md` before creating an exercise. Scope subsequent reads and commands to the selected exercise. Do not glob or read `.instructor/` during coaching. If you already know the answer from generation, preserve the same spoiler boundary in your replies.
+
+## Practice boundaries
+
+- Generating an exercise means creating the starter, not completing the candidate's assignment. Do not repair intentional bugs, add the requested feature, or prefill the candidate's design.
+- During practice, give hints only when requested, progressively. Do not edit the candidate's solution unless they ask you to implement or fix it. An explicit request for a worked solution overrides the spoiler boundary; label the result as a solution.
+- When assessing, preserve the candidate's files. Put findings and scoring in `FEEDBACK.md`; do not silently fix the submission or regenerate its tests. Judge alternative valid approaches against the brief, not similarity to a reference answer.
+- Intentional defects must be confined to exercise projects. Repository tooling and instructions should be correct.
+- Keep assumptions and public acceptance criteria in the brief. No secret requirements in grading. Separate untested claims from observed results.
+- Never overwrite another exercise or an existing submission. Check existing metadata and topics before generating to avoid accidental duplicates; explicit repeat practice may create a new variation.
+- Record the runtime, exact install/run/test commands, and expected starter behavior. Pin third-party dependency versions and include the ecosystem's lockfile when applicable. Prefer small projects and local fixtures with no paid services or credentials.
+- Use `Europe/Bucharest` for dated feedback and practice logs. If asked to create external work-related tasks, reuse the existing `Work` label, infer priority, preserve explicit dates, and avoid duplicates. A due date is not a notification.
+
+## Excalidraw
+
+Read `docs/excalidraw.md`. Use the configured Excalidraw MCP when available; discover its tools and follow its element-format reference. Retain an editable `.excalidraw` artifact in the exercise. Assess the user's saved file or current accessible scene, never an imagined diagram. If tools are unavailable, explain that limitation and use the local-file workflow. Do not claim a live connection or visual inspection that did not occur.

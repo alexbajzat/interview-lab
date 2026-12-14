@@ -1,0 +1,54 @@
+# Exercise contract
+
+## Required files
+
+- `exercise.json`: metadata described below.
+- `AGENTS.md`: exercise-specific scope, working directory, commands, and practice boundaries. Do not disclose intentional defects or solutions.
+- `BRIEF/SUMMARY.md`: complete candidate-facing exercise information, using `templates/SUMMARY.md`.
+- `project/`: actual runnable starter for code exercises; a design workspace for system-design exercises.
+- `SUBMISSION.md`: candidate's reasoning and evidence, initially an unfilled submission template.
+
+System-design projects also contain `project/design/architecture.excalidraw` (initially blank unless a partial design is part of the task) and `project/design/DECISIONS.md` for assumptions, estimates, and tradeoffs. There is no need to invent runnable code for a design-only exercise; set language to `agnostic` unless code is actually part of the assignment.
+
+## Metadata
+
+```json
+{
+  "schema_version": 1,
+  "id": "0001-job-queue",
+  "title": "Background job queue",
+  "kind": "debugging",
+  "language": "Python",
+  "level": "mid",
+  "timebox_minutes": 45,
+  "status": "draft",
+  "topics": ["queues", "retries"],
+  "created_at": "2026-12-14T12:00:00+02:00"
+}
+```
+
+Kinds: `code-review`, `feature`, `debugging`, `system-design`.
+Levels: `junior`, `mid`, `senior`, `staff`.
+Statuses: `draft`, `ready`, `in-progress`, `submitted`, `reviewed`.
+Use a unique increasing ID; do not rename a started exercise. The timestamp is an actual creation time in Europe/Bucharest, not the sample above.
+
+`draft` means incomplete authoring. `ready` means the starter and instructions have been checked. `in-progress` starts when the user begins; `submitted` requires a submission or review request; `reviewed` requires feedback. Do not infer completion from elapsed time.
+
+## Brief and starter quality
+
+Include the scenario, type, level, language/runtime, estimated duration, learning objectives, task, constraints, acceptance criteria, setup, exact commands, expected baseline results, deliverables, scoring dimensions, and what is out of scope. Timeboxes guide practice; they do not start a timer or create a reminder.
+
+| Kind | Starter and expected candidate output |
+| --- | --- |
+| `code-review` | A plausible, runnable change or small codebase with realistic issues. State whether the candidate reviews the whole project or a specific diff. Candidate delivers prioritized findings with locations, consequences, and proposed fixes; code changes are optional unless requested. |
+| `feature` | A working baseline with passing existing tests. Specify the new behavior and examples. Candidate implements the feature with regression tests. Do not preimplement it. |
+| `debugging` | A reproducible symptom and enough context to investigate it. Separate passing baseline checks from a documented failing reproduction where appropriate. Candidate diagnoses, fixes, and adds a regression test. Avoid giving away the root cause in filenames or comments. |
+| `system-design` | A scenario, workload, functional requirements, reliability/latency constraints, and explicit tradeoffs to explore. Candidate delivers a diagram, assumptions, estimates, data/API model, failure analysis, and decisions. Leave architectural choices open. |
+
+Code starters should resemble interview-sized projects, with meaningful behavior and fixtures rather than empty functions everywhere. Keep accidental setup failures separate from deliberate exercise behavior. Demonstrate that the assignment is solvable using a temporary copy or instructor-only reference patch; leave the candidate starter unchanged.
+
+## Authoring record and feedback
+
+Store optional answer keys and author validation in `.instructor/<id>/`. Record expected findings, accepted alternatives, reference checks, and hint progression there. These files are local only and are not required to assess an exercise.
+
+On assessment, write `FEEDBACK.md` containing the overall score, per-dimension evidence, strengths, prioritized gaps, checks actually run and their outcomes, limitations, and a focused next practice step. Use `docs/rubrics.md`. Do not invent runtime results or treat an answer key as the sole valid solution.
