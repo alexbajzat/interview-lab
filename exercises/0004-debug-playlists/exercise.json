@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "0004-debug-playlists",
+  "title": "Debug the playlist editor",
+  "kind": "debugging",
+  "language": "Java",
+  "level": "mid",
+  "timebox_minutes": 30,
+  "status": "ready",
+  "topics": [
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "transaction boundaries",
+    "entity associations",
+    "SQL query counts"
+  ],
+  "created_at": "2026-12-14T23:35:05+02:00"
+}
