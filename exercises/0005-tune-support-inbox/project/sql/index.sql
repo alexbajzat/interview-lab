@@ -1,0 +1,1 @@
+-- Add at most one index here. Keep the existing indexes and data intact.

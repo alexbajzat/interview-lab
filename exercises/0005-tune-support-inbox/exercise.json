@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "0005-tune-support-inbox",
+  "title": "Debug a slow support inbox",
+  "kind": "debugging",
+  "language": "Java",
+  "level": "senior",
+  "timebox_minutes": 60,
+  "status": "ready",
+  "topics": [
+    "Hibernate performance",
+    "Spring dependency injection",
+    "REST exception handling",
+    "Java concurrency",
+    "PostgreSQL",
+    "EXPLAIN ANALYZE",
+    "Index design"
+  ],
+  "created_at": "2026-12-15T16:38:38+02:00"
+}
