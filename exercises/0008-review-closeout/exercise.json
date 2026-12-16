@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "0008-review-closeout",
+  "title": "Reconcile the daily shop closeout",
+  "kind": "code-review",
+  "language": "Java",
+  "level": "senior",
+  "timebox_minutes": 45,
+  "status": "draft",
+  "topics": [
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "aggregation",
+    "projections",
+    "MySQL indexes",
+    "read consistency"
+  ],
+  "created_at": "2026-12-16T19:08:44+02:00"
+}
