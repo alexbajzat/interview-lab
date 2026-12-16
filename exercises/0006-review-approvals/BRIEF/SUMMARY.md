@@ -6,6 +6,8 @@ A customer opens a signed estimate after an advisor has discussed the price. Rev
 
 ## What to review
 
+[Review the proposed change on GitHub (PR #10 · Files changed)](https://github.com/alexbajzat/interview-lab/pull/10/files)
+
 Compare `feature/0006-approvals` against `exercise/0006-review-approvals`. From any Interview Lab checkout run
 
 ```sh
