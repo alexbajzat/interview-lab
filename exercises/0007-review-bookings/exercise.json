@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "0007-review-bookings",
+  "title": "Book a service bay online",
+  "kind": "code-review",
+  "language": "Java",
+  "level": "senior",
+  "timebox_minutes": 45,
+  "status": "draft",
+  "topics": [
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "calendar intervals",
+    "time zones",
+    "isolation",
+    "locking reads"
+  ],
+  "created_at": "2026-12-16T19:08:44+02:00"
+}
