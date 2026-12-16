@@ -6,6 +6,8 @@ A manager compares deposit totals with register receipts before closing the shop
 
 ## What to review
 
+[Review the proposed change on GitHub (PR #12 · Files changed)](https://github.com/alexbajzat/interview-lab/pull/12/files)
+
 Compare `feature/0008-closeout` against `exercise/0008-review-closeout`. From any Interview Lab checkout run
 
 ```sh
