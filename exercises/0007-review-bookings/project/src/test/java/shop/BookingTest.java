@@ -22,4 +22,21 @@ class BookingTest {
                 .extracting(b -> b.id).containsExactly(visit.id);
         assertThat(calendar.startingOn(1, LocalDate.parse("2026-07-14"), shop)).isEmpty();
     }
+
+    @Test
+    void booksOneBayAndShowsTheVisit() {
+        var local = LocalDateTime.parse("2026-07-14T09:30");
+        long id = calendar.book(3, local, shop, 45);
+        assertThat(calendar.startingOn(3, local.toLocalDate(), shop))
+                .extracting(b -> b.id).containsExactly(id);
+        assertThatThrownBy(() -> calendar.book(3, local, shop, 15))
+                .isInstanceOf(CalendarDesk.BayBusy.class);
+        assertThat(calendar.book(4, local, shop, 45)).isNotEqualTo(id);
+    }
+
+    @Test
+    void rejectsShortVisit() {
+        var local = LocalDateTime.parse("2026-07-14T09:30");
+        assertThatIllegalArgumentException().isThrownBy(() -> calendar.book(5, local, shop, 14));
+    }
 }
