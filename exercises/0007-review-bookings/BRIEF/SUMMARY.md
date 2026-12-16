@@ -6,6 +6,8 @@ Shops want to offer open bay times directly to drivers. Review the booking comma
 
 ## What to review
 
+[Review the proposed change on GitHub (PR #11 · Files changed)](https://github.com/alexbajzat/interview-lab/pull/11/files)
+
 Compare `feature/0007-bookings` against `exercise/0007-review-bookings`. From any Interview Lab checkout run
 
 ```sh
