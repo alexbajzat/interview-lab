@@ -6,6 +6,8 @@ The payments team wants to send approved partial refunds from a background worke
 
 ## What to review
 
+[Review the proposed change on GitHub (PR #13 · Files changed)](https://github.com/alexbajzat/interview-lab/pull/13/files)
+
 Compare `feature/0009-refunds` against `exercise/0009-review-refunds`. From any Interview Lab checkout run
 
 ```sh
