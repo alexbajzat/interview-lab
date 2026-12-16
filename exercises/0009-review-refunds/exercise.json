@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "0009-review-refunds",
+  "title": "Dispatch pending card refunds",
+  "kind": "code-review",
+  "language": "Java",
+  "level": "senior",
+  "timebox_minutes": 45,
+  "status": "draft",
+  "topics": [
+    "Spring Boot",
+    "Spring Data JPA",
+    "Hibernate",
+    "idempotency",
+    "executor capacity",
+    "error recovery",
+    "transaction scope"
+  ],
+  "created_at": "2026-12-16T19:08:44+02:00"
+}
