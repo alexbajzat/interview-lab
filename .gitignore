@@ -1,6 +1,6 @@
 .DS_Store
-.instructor/*
-!.instructor/AGENTS.md
+/.instructor/
+/exercises/
 __pycache__/
 *.py[cod]
 .venv/

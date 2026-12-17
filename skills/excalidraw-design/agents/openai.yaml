@@ -1,0 +1,6 @@
+interface:
+  display_name: "Excalidraw Design Interview"
+  short_description: "Draw context or inspect a system design submission"
+  default_prompt: "Use $excalidraw-design to assess my saved diagram against the exercise brief."
+policy:
+  allow_implicit_invocation: true
